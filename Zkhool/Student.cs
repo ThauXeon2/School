@@ -17,7 +17,7 @@ namespace Zkhool
             if (data.Length == 3)
             {
                 Name = data[0];
-                BirthYear = int.Parse(data[1]);
+                BirthYear = int.Parse(data[1].Trim('.'));
                 Gender = data[2];
             }
         }
